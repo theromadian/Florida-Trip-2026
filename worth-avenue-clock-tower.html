@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Municipal Beach &amp; Worth Avenue Clock Tower — Florida Trip 2026</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --sand: #f5efe6;
+      --cream: #fdfaf6;
+      --ocean: #3a7ca5;
+      --deep: #1b3f5e;
+      --coral: #d4735e;
+      --palm: #5a8a6a;
+      --gold: #c9a84c;
+      --text: #2a2118;
+      --muted: #8a7a6a;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background-color: var(--cream);
+      color: var(--text);
+      font-family: 'Jost', sans-serif;
+      font-weight: 300;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* ── NAV ── */
+    .place-nav {
+      background: var(--deep);
+      padding: 1rem 2rem;
+      display: flex;
+      align-items: center;
+    }
+
+    .back-link {
+      color: var(--gold);
+      text-decoration: none;
+      font-family: 'Jost', sans-serif;
+      font-weight: 400;
+      font-size: 0.85rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      transition: opacity 0.2s;
+    }
+    .back-link:hover { opacity: 0.7; }
+
+    /* ── HERO STRIP ── */
+    .place-hero {
+      background: var(--deep);
+      color: white;
+      padding: 3rem 2rem 2.5rem;
+      text-align: center;
+    }
+
+    .place-tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      border: 1px solid var(--gold);
+      padding: 0.25rem 0.75rem;
+      border-radius: 2px;
+      margin-bottom: 1rem;
+    }
+
+    .place-destination {
+      font-size: 0.8rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.45);
+      margin-bottom: 0.5rem;
+    }
+
+    .place-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 300;
+      font-size: clamp(2.2rem, 5vw, 3.5rem);
+      line-height: 1.1;
+      color: #fff;
+      margin-bottom: 0.75rem;
+    }
+
+    .place-address {
+      font-size: 0.82rem;
+      color: rgba(255,255,255,0.55);
+      letter-spacing: 0.06em;
+    }
+
+    /* ── TWO-COLUMN BODY ── */
+    .place-body {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      flex: 1;
+    }
+
+    /* ── CONTENT (left) ── */
+    .place-content {
+      padding: 3rem 2.5rem;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .place-summary {
+      font-size: 1.05rem;
+      line-height: 1.8;
+      color: var(--text);
+      margin-bottom: 2.5rem;
+    }
+
+    .detail-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .detail-label {
+      font-weight: 500;
+      color: var(--text);
+      min-width: 80px;
+    }
+
+    .maps-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-top: 2rem;
+      padding: 0.85rem 2rem;
+      background: var(--ocean);
+      color: #fff;
+      text-decoration: none;
+      font-family: 'Jost', sans-serif;
+      font-weight: 400;
+      font-size: 0.85rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      border-radius: 2px;
+      transition: background 0.2s, transform 0.15s;
+      align-self: flex-start;
+    }
+
+    .maps-btn:hover {
+      background: var(--deep);
+      transform: translateY(-1px);
+    }
+
+    .divider {
+      border: none;
+      border-top: 1px solid rgba(0,0,0,0.08);
+      margin: 2rem 0;
+    }
+
+    /* ── MAP (right) ── */
+    .place-map {
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    .place-map iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--deep);
+      color: rgba(255,255,255,0.4);
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.75rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 768px) {
+      .place-body {
+        grid-template-columns: 1fr;
+      }
+      .place-map {
+        position: relative;
+        height: 320px;
+        order: -1;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+  <nav class="place-nav">
+    <a href="../florida-trip-2026_4.html" class="back-link">&#8592; Back to Florida Trip 2026</a>
+  </nav>
+
+  <div class="place-hero">
+    <div class="place-destination">Palm Beach</div>
+    <div class="place-tag">Sunset</div>
+    <h1 class="place-name">Municipal Beach &amp; Worth Avenue Clock Tower</h1>
+    <div class="place-address">Worth Avenue, Palm Beach, FL</div>
+  </div>
+
+  <div class="place-body">
+
+    <div class="place-content">
+      <p class="place-summary">Palm Beach&rsquo;s Municipal Beach is the island&rsquo;s welcoming stretch of Atlantic shoreline, perfect for a morning walk or an afternoon in the sun. A short stroll inland brings you to Worth Avenue, one of the most glamorous shopping streets in America, lined with Mediterranean Revival architecture, designer boutiques, and hidden courtyards called &ldquo;vias.&rdquo; The ornate Worth Avenue Clock Tower marks the western end of the avenue and offers a prime vantage point for watching the sun set over the Intracoastal Waterway.</p>
+
+      <hr class="divider"/>
+
+      <div class="detail-row">
+        <span class="detail-label">Type</span>
+        <span>🌅&ensp;Sunset</span>
+      </div>
+      <div class="detail-row">
+        <span class="detail-label">Location</span>
+        <span>Palm Beach</span>
+      </div>
+      <div class="detail-row">
+        <span class="detail-label">Address</span>
+        <span>Worth Avenue, Palm Beach, FL</span>
+      </div>
+
+      <a href="https://www.google.com/maps/search/Worth+Avenue+Clock+Tower+Palm+Beach+FL" class="maps-btn" target="_blank">
+        Open in Google Maps &#8599;
+      </a>
+    </div>
+
+    <div class="place-map">
+      <iframe
+        src="https://maps.google.com/maps?q=Worth+Avenue+Clock+Tower%2C+Palm+Beach%2C+FL&output=embed&z=16"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Municipal Beach &amp; Worth Avenue Clock Tower on Google Maps"
+      ></iframe>
+    </div>
+
+  </div>
+
+  <footer>
+    Florida Trip &nbsp;·&nbsp; 2026 &nbsp;·&nbsp; Palm Beach County
+  </footer>
+
+</body>
+</html>
